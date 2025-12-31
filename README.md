@@ -5,7 +5,7 @@
 >
 > Any use or distribution of the code that occurred while the repository was considered public domain remains valid. However, once the repository reverts to its original license, any new use or distribution must comply with the existing license terms.
 >
-> **Example (in 2025):**
+> **Example (in 2026):**
 >
-> - `Copyright (c) 2022-2024 Jim Philip` - Not yet public domain (eligible in 2026)
-> - `Copyright (c) 2022-2023 Jim Philip` - Now public domain (license not updated for 2 years)
+> - `Copyright (c) 2023-2025 Jim Philip` - Not yet public domain (eligible in 2026)
+> - `Copyright (c) 2023-2024 Jim Philip` - Now public domain (license not updated for 2 years)
