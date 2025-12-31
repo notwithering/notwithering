@@ -7,5 +7,5 @@
 >
 > **Example (in 2026):**
 >
-> - `Copyright (c) 2023-2025 Jim Philip` - Not yet public domain (eligible in 2026)
+> - `Copyright (c) 2023-2025 Jim Philip` - Not yet public domain (eligible in 2027)
 > - `Copyright (c) 2023-2024 Jim Philip` - Now public domain (license not updated for 2 years)
